@@ -1,0 +1,13 @@
+Al abrir el programa si no se cuenta con un archivo de texto llamado "users.txt" en el mismo nivel que el programa .jar ejecutable se creara el archivo y se populara con usuarios predeterminados. En el caso de que el usuario del programa si cuenta con un archivo de texto llamado "users.txt" en el mismo nivel que el programa simplemente se leera y almacenaran los valores en un HashMap. Los valores almacenados en el HashMap se utilizaran para acceder al resto del program mediante un Login donde el usuario debera ingresar un nombre de usuario y contrasena asociados en el HashMap.
+
+Al acceder se tendran 3 botones los cuales indican que es lo que desea anadir el usuario: un doctor, un paciente, o una cita. Esto se despliega en su propia ventana cerrando la ventana de ingreso anterior. Escogiendo una de las tres opciones mencionadas abrira una nueva ventana pero no cerrara la ventana actual, ademas se pueden cerrar las ventanas de agregar doctor, paciente, y citas sin que se cierre la ventana actual.
+
+>Doctor: Escogiendo la opcion de doctor abrira una ventana nueva la cual tendra 3 campos para ingresar texto (ID del doctor, Especialidad, Nombre). Llenando estos campos y dandole click al boton presente agregara los datos al archivo de texto asociado a doctores y a un ArrayList en el sistema.
+
+>Paciente: Escogiendo la opcion de doctor abrira una ventana nueva la cual tendra 2 campos para ingresar texto (ID del paciente, Nombre). Llenando estos campos y dandole click al boton presente agregara los datos al archivo de texto asociado a pacientes y a un HashMap en el sistema.
+
+>Citas: Escogiendo la opcion de doctor abrira una ventana nueva la cual tendra 5 campos para ingresar texto (Fecha de la cita, Razon de la cita, ID de la cita, ID del doctor asignado, ID del paciente asignado). Llenando estos campos y dandole click al boton presente agregara los datos al archivo de texto asociado a doctores y a un ArrayList en el sistema.
+
+Cerrando el programa se tendran 4 archivos de texto presentes ("users.txt", "appointments.txt", "doctors.txt", "patients.txt") los cuales almacenaran los datos ingresados en el programa. En el caso de no existir cualquiera de estos archivos se creara automaticamente, luego se leeran, existan inicialmente o no. De esta manera si el usuario decidio contar con estos archivos antes de iniciar el programa se leera los archivos y los tendra presente.
+
+<<<Cabe mencionar que las especificaciones no menciono dar de baja doctores, pacientes, o citas, ademas de que no pidio acceder o desplegar los contenidos de los archivos en la pantalla o consola, por lo que el uso esperado es un tanto ambiguo fuera de simplemente ingresar valores de manera mas rapida en los archivos respectivos.>>>
